@@ -1,0 +1,212 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/tale.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/smile.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/hello.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/mile.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/doll.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/snail.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/pull.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/steal.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/fell.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Click the button to hear the word.<br> Identify if the word has:",
+    "Q_sound": "./sound/final.mp3",
+    "options": [
+      {"text": "L", "audio": ""},
+      {"text": "LL", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Choose the correct spelling.",
+    "Q_sound": "",
+    "options": [
+      {"text": "Friendlly", "audio": ""},
+      {"text": "Friendly", "audio": ""},
+      {"text": "Friendli", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Which spelling is right?",
+    "Q_sound": "",
+    "options": [
+      {"text": "Hollday", "audio": ""},
+      {"text": "Holiday", "audio": ""},
+      {"text": "Holiiday", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Pick the correct word:",
+    "Q_sound": "",
+    "options": [
+      {"text": "Smal", "audio": ""},
+      {"text": "Smalle", "audio": ""},
+      {"text": "Small", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Which is spelt correctly?",
+    "Q_sound": "",
+    "options": [
+      {"text": "Telephone", "audio": ""},
+      {"text": "Telphone", "audio": ""},
+      {"text": "Telefone", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Choose the right spelling:",
+    "Q_sound": "",
+    "options": [
+      {"text": "Doller", "audio": ""},
+      {"text": "Dollar", "audio": ""},
+      {"text": "Dolar", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Pick the proper spelling:",
+    "Q_sound": "",
+    "options": [
+      {"text": "Trevell", "audio": ""},
+      {"text": "Travel", "audio": ""},
+      {"text": "Traveel", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Which is right?",
+    "Q_sound": "",
+    "options": [
+      {"text": "Silenty", "audio": ""},
+      {"text": "Silently", "audio": ""},
+      {"text": "Silentley", "audio": ""}
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Which spelling is accurate?",
+    "Q_sound": "",
+    "options": [
+      {"text": "Excellant", "audio": ""},
+      {"text": "Exellent", "audio": ""},
+      {"text": "Excellent", "audio": ""}
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Pick the right spelling:",
+    "Q_sound": "",
+    "options": [
+      {"text": "Also", "audio": ""},
+      {"text": "Allso", "audio": ""},
+      {"text": "Alsoo", "audio": ""}
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Which word is correct?",
+    "Q_sound": "",
+    "options": [
+      {"text": "Chilld", "audio": ""},
+      {"text": "Child", "audio": ""},
+      {"text": "Chiled", "audio": ""}
+    ],
+    "correct": 1
+  }
+]
